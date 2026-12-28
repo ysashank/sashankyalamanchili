@@ -1,154 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
   <title>Privacy Policy · Studio</title>
-  <style>
-    :root {
-      --bg: #0a0a0a;
-      --surface: #141414;
-      --border: #2a2a2a;
-      --text: #e8e8e8;
-      --muted: #888;
-      --accent: #fff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "San Francisco", "Helvetica Neue", sans-serif;
-      font-size: 17px;
-      line-height: 1.7;
-      padding: 2rem 1.25rem 5rem;
-      max-width: 680px;
-      margin: 0 auto;
-    }
-
-    header {
-      padding: 3rem 0 2.5rem;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 2.5rem;
-    }
-
-    .app-name {
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 0.5rem;
-    }
-
-    h1 {
-      font-size: 28px;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: -0.02em;
-      margin-bottom: 0.6rem;
-    }
-
-    .updated {
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    h2 {
-      font-size: 18px;
-      font-weight: 600;
-      color: var(--accent);
-      margin: 2.5rem 0 0.75rem;
-      letter-spacing: -0.01em;
-    }
-
-    p {
-      color: var(--text);
-      margin-bottom: 1rem;
-    }
-
-    ul {
-      padding-left: 1.4rem;
-      margin-bottom: 1rem;
-    }
-
-    li {
-      margin-bottom: 0.4rem;
-      color: var(--text);
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: underline;
-      text-decoration-color: var(--border);
-      text-underline-offset: 3px;
-    }
-
-    a:hover {
-      text-decoration-color: var(--muted);
-    }
-
-    .callout {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem 1.5rem;
-      margin: 2rem 0;
-    }
-
-    .callout p {
-      margin: 0;
-      font-size: 15px;
-      color: var(--muted);
-    }
-
-    .callout strong {
-      color: var(--text);
-    }
-
-    footer {
-      margin-top: 4rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--border);
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    footer a {
-      color: var(--muted);
-    }
-  </style>
+  <meta name="description" content="The privacy policy of Studio, a private app for Sashank Yalamanchili's own channels." />
+  <link rel="icon" href="/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="/favicon/site.webmanifest" />
+  <link rel="stylesheet" href="/design/styles.css" />
 </head>
-<body>
 
-  <header>
-    <p class="app-name">Studio</p>
-    <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 17, 2026</p>
+<body class="site">
+  <a class="skip-link" href="#main">Skip to Content</a>
+  <header class="navbar">
+    <div class="navbar__left"><a class="wordmark wordmark--lg" href="/"><svg class="wordmark__mark" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" style="fill:var(--color-text)" /><circle cx="5" cy="5" r="2.5" style="fill:var(--color-background)" /></svg><span class="wordmark__name">Sashank Yalamanchili</span></a></div>
+    <div class="navbar__right"><a class="btn btn--plain" href="/profile/">Profile</a></div>
   </header>
 
-  <div class="callout">
-    <p><strong>The short version:</strong> Studio is a private app for Sashank Yalamanchili's own channels. It uses the accounts you connect only to make and publish your videos, and it never sells your data or shares it for anyone else's use.</p>
-  </div>
+  <main class="doc doc--single" id="main">
+    <header class="doc__header">
+      <p class="doc__eyebrow">Studio</p>
+      <h1 class="doc__title">Privacy Policy</h1>
+      <p class="doc__meta"><span>Last updated December 17, 2026</span><span data-role="reading-time"></span></p>
+    </header>
+    <article class="doc__body prose">
+      <blockquote><p><strong>The short version:</strong> Studio is a private app for Sashank Yalamanchili's own channels. It uses the accounts you connect only to make and publish your videos, and it never sells your data or shares it for anyone else's use.</p></blockquote>
+      <h2 id="what-studio-uses">What Studio uses</h2>
+      <p>With your permission, Studio uses YouTube API Services to read your channel's videos, playlists, comments and analytics, and to upload and update your videos. It uses the Dropbox, Facebook and Instagram accounts you connect to read your footage and post your videos.</p>
+      <p>By using Studio with YouTube, you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <h2 id="your-control">Your control</h2>
+      <p>You can remove Studio's access to your Google account at any time in <a href="https://myaccount.google.com/permissions">Google's security settings</a>. To have your data deleted, write to <a href="mailto:dev@sashankyalamanchili.com">dev@sashankyalamanchili.com</a>.</p>
+      <h2 id="changes">Changes</h2>
+      <p>If this policy changes, the date above changes with it.</p>
+    </article>
+  </main>
 
-  <h2>What Studio uses</h2>
-  <p>With your permission, Studio uses YouTube API Services to read your channel's videos, playlists, comments and analytics, and to upload and update your videos. It uses the Dropbox, Facebook and Instagram accounts you connect to read your footage and post your videos.</p>
-  <p>By using Studio with YouTube, you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-
-  <h2>Your control</h2>
-  <p>You can remove Studio's access to your Google account at any time in <a href="https://myaccount.google.com/permissions">Google's security settings</a>. To have your data deleted, write to <a href="mailto:dev@sashankyalamanchili.com">dev@sashankyalamanchili.com</a>.</p>
-
-  <h2>Changes</h2>
-  <p>If this policy changes, the effective date above changes with it.</p>
-
-  <footer>
-    <p>Sashank Yalamanchili &copy; 2026</p>
-  </footer>
-
+  <footer class="footer footer--rule"><div class="wrap footer__row"><p>© Sashank Yalamanchili. All rights reserved.</p></div></footer>
+  <script src="/design/behaviors.js"></script>
+  <script src="/design/document.js"></script>
 </body>
+
 </html>

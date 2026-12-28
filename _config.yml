@@ -1,3 +1,8 @@
+theme: null
 exclude:
   - README.md
+  - design/commit.txt
+  - design/readme.md
+  - design/tokens
+  - design/voice.md
   - script

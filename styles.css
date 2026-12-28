@@ -51,6 +51,9 @@
   .role__company{font-size:var(--text-17);font-weight:var(--weight-semibold);}
   .role__place{color:var(--color-text-secondary);font-size:var(--text-15);}
   .role__text{margin-top:var(--space-12);max-width:var(--width-reading);text-wrap:pretty;}
+  .role__clients{display:grid;gap:var(--space-24);margin-top:var(--space-16);padding:0;list-style:none;}
+  .role__client{margin:0;font-size:var(--text-17);font-weight:var(--weight-semibold);text-wrap:balance;}
+  .role__clients .role__text{margin:var(--space-4) 0 0;}
   .role__link{margin-top:var(--space-8);justify-self:start;}
 
   .credentials{list-style:none;margin:0;padding:0;}
